@@ -24,12 +24,11 @@ public class Cliente {
     public Integer getDNI() {
         return DNI;
     }
-
-    public CriterioDeReceta getCriterio() {
-        return criterio;
-    }
-
     
+    public Boolean leGusta(Receta unaReceta){
+        return criterio.leGusta(unaReceta);
+    }
+        
     
     public void AgregarReceta( Receta unaReceta){
         listaRecetasCli.add(unaReceta);
@@ -38,5 +37,11 @@ public class Cliente {
     public List<Receta> getListaRecetas() {
         return listaRecetasCli;
     }
+
+    public CriterioDeReceta getCriterio() {
+        return criterio;
+    }
+
+    
     
 }

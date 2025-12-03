@@ -21,7 +21,7 @@ public class Nutricionista {
 
     public void VisitarUnCliente(Cliente unCliente){
         // busca una receta o crea el batido magico
-        Receta recetaElegida = listaRecetasNutri.stream().filter(r -> unCliente.getCriterio().leGusta(r)).findFirst().orElse(this.batidoMagico());
+        Receta recetaElegida = listaRecetasNutri.stream().filter(r -> unCliente.leGusta(r)).findFirst().orElse(this.batidoMagico());
         // se la agrega a la lista del cliente
         unCliente.AgregarReceta(recetaElegida);
         // lo elimina de su lista
